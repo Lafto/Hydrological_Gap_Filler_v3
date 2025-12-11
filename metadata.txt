@@ -1,0 +1,15 @@
+[general]
+name=Hydrological Data Gap Filler
+qgisMinimumVersion=3.16
+description=Comprehensive hydrological and meteorological data gap filling tool
+version=3.0
+author=M. G. Gurmu
+email=mggurmu@gmail.com
+about=Fill gaps in hydrological and meteorological time series data using intelligent methods including machine learning approaches.
+
+[plugin]
+category=Hydrology
+tags=data processing,hydrology,meteorology,gap filling,time series
+icon=icon.png
+experimental=False
+deprecated=False
